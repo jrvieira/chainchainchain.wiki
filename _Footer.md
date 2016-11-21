@@ -1,1 +1,1 @@
-Licensed under the MIT license.
+This library is licensed under the MIT license.
