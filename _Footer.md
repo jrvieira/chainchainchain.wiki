@@ -1,4 +1,1 @@
-- chain
-- dechain
-- inchain
-- rechain
+Licensed under the MIT license.
